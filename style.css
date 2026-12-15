@@ -32,3 +32,6 @@ nav{gap:6px;padding-left:8px;padding-right:8px}nav button{min-width:0;border:1px
 
 /* Training type colors: blue strength, green cardio */
 .month-day.is-strength,.month-key.strength{background:#356baf}.month-day.is-cardio,.month-key.cardio{background:#267c60}.month-day.is-both,.month-key.both{position:relative;isolation:isolate;overflow:hidden;background:none;border-color:transparent}.month-day.is-both::before,.month-day.is-both::after,.month-key.both::before,.month-key.both::after{content:"";position:absolute;top:0;bottom:0;z-index:-1;pointer-events:none}.month-day.is-both::before,.month-key.both::before{left:0;right:50%;background:#356baf}.month-day.is-both::after,.month-key.both::after{left:50%;right:0;background:#267c60}.month-day.is-both.is-today{border-color:#efce80;box-shadow:0 0 0 1px #efce80 inset}.month-day.is-trained{color:#fff}.month-day.is-trained.is-today{color:#fff}.month-legend{gap:9px}.watch-card .watch-metrics>div:nth-child(2) b{color:#62e6ae}
+
+/* Keep import confirmation clear of fixed bottom navigation */
+#watchCommit{scroll-margin-bottom:calc(100px + env(safe-area-inset-bottom,0px));scroll-margin-top:16px}
